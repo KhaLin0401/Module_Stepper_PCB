@@ -1,0 +1,20 @@
+Added Component: Designator=U3(SOIC127P700X210-16N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/TLP281-4/Toshiba/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Toshiba Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TLP281-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOP-16 Toshiba"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TLP281-4/Toshiba/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC22_2 Pin=U3-1
+Added Pin To Net: NetName=DGND Pin=U3-2
+Added Pin To Net: NetName=NetC24_2 Pin=U3-5
+Added Pin To Net: NetName=DGND Pin=U3-6
+Added Pin To Net: NetName=NetC29_2 Pin=U3-7
+Added Pin To Net: NetName=DGND Pin=U3-8
+Added Pin To Net: NetName=PGND Pin=U3-9
+Added Pin To Net: NetName=DIR Pin=U3-10
+Added Pin To Net: NetName=PGND Pin=U3-11
+Added Pin To Net: NetName=RESET Pin=U3-12
+Added Pin To Net: NetName=PGND Pin=U3-15
+Added Pin To Net: NetName=SLEEP Pin=U3-16
+Added Member To Class: ClassName=H_Bridge Member=Component U3 TLP281-4

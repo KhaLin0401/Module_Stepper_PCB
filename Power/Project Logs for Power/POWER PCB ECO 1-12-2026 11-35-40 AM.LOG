@@ -1,0 +1,8 @@
+Change Component Comment : Designator=R37 Old Comment=56k New Comment=22k
+Change component parameters: Designator = "R37" ("R37"); Footprint = "TRO SMD 0805"; UniqueID = "\IENDDMUN" ("\IENDDMUN")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005248"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 5% 22k"; VariantName = "[No Variations]"

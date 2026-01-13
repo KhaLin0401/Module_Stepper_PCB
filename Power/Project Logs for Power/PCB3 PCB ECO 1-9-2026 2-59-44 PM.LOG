@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=NetC1_1 Pin=C2-2
+Removed Pin From Net: NetName=PGND Pin=C2-2
+Change Component Footprint: Designator=C1 Old Footprint=tu hoa 18mm New Footprint=DIP-EC10X22X40
+Change Component Footprint: Designator=C2 Old Footprint=tu hoa 18mm New Footprint=DIP-EC10X22X40
+Change component parameters: Designator = "C1" ("C1"); Footprint = "tu hoa 18mm"; UniqueID = "\VNDIVDHE" ("\VNDIVDHE")
+Change component parameters: Designator = "C2" ("C2"); Footprint = "tu hoa 18mm"; UniqueID = "\VJDYTVUZ" ("\VJDYTVUZ")
+Added Pin To Net: NetName=NetC1_1 Pin=C2-1

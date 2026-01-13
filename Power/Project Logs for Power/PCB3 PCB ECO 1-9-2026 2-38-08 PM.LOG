@@ -1,0 +1,26 @@
+Added Component: Designator=J1(KF128-5.08-2P)
+Added Component: Designator=J2(KF128-3.81-4P)
+Add component: Footprint Not Found SOIC127P700X210-16N
+Added Pin To Net: NetName=AOUT1 Pin=J2-1
+Added Pin To Net: NetName=AOUT2 Pin=J2-2
+Added Pin To Net: NetName=BOUT1 Pin=J2-3
+Added Pin To Net: NetName=BOUT2 Pin=J2-4
+Add Pin To Net: Unknown Pin: Pin U3-1
+Add Pin To Net: Unknown Pin: Pin U3-2
+Add Pin To Net: Unknown Pin: Pin U3-5
+Add Pin To Net: Unknown Pin: Pin U3-6
+Add Pin To Net: Unknown Pin: Pin U3-7
+Add Pin To Net: Unknown Pin: Pin U3-8
+Add Pin To Net: Unknown Pin: Pin U3-9
+Add Pin To Net: Unknown Pin: Pin U3-10
+Add Pin To Net: Unknown Pin: Pin U3-11
+Add Pin To Net: Unknown Pin: Pin U3-12
+Add Pin To Net: Unknown Pin: Pin U3-15
+Add Pin To Net: Unknown Pin: Pin U3-16
+Change Net Name : Old Net Name=AOUT1 New Net Name=A+
+Change Net Name : Old Net Name=AOUT2 New Net Name=A-
+Change Net Name : Old Net Name=BOUT1 New Net Name=B+
+Change Net Name : Old Net Name=BOUT2 New Net Name=B-
+Added Member To Class: ClassName=DC_IN Member=Component J1 KF128-2P
+Added Member To Class: ClassName=H_Bridge Member=Component J2 KF128-4P
+Add Class Member: Failed to add class member : Component U3 TLP281-4
