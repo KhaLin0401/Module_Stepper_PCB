@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=5V Pin=C31-2
+Removed Pin From Net: NetName=5V Pin=Q9-8
+Removed Pin From Net: NetName=5V Pin=R32-1
+Removed Pin From Net: NetName=5V Pin=R33-1
+Added Pin To Net: NetName=5V_OUT Pin=C31-2
+Added Pin To Net: NetName=5V_OUT Pin=Q9-8
+Added Pin To Net: NetName=5V_OUT Pin=R32-1
+Added Pin To Net: NetName=5V_OUT Pin=R33-1
+Added Member To Class: ClassName=H_Bridge Member=Component D6 SS54B
