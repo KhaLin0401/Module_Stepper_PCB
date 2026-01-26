@@ -1,0 +1,36 @@
+Added Component: Designator=J3(IDC2.54-12P)
+Added Component: Designator=XH1(XH4/2.54mm/180)
+Added Pin To Net: NetName=BEMF Pin=J3-2
+Added Pin To Net: NetName=DIR_MCU Pin=J3-7
+Added Pin To Net: NetName=FAULT_MCU Pin=J3-9
+Added Pin To Net: NetName=5V Pin=XH1-1
+Added Pin To Net: NetName=3V3 Pin=XH1-2
+Added Pin To Net: NetName=DGND Pin=XH1-3
+Added Pin To Net: NetName=DGND Pin=XH1-4
+Added Pin To Net: NetName=PULSE_MCU Pin=J3-5
+Added Pin To Net: NetName=PULSE_MCU Pin=R35-1
+Added Pin To Net: NetName=PULSE_MCU Pin=R37-2
+Added Net: Name=PULSE_MCU
+Added Pin To Net: NetName=RESET_MCU Pin=J3-3
+Added Pin To Net: NetName=RESET_MCU Pin=R27-2
+Added Net: Name=RESET_MCU
+Added Pin To Net: NetName=SLEEP_MCU Pin=J3-1
+Added Pin To Net: NetName=SLEEP_MCU Pin=R22-2
+Added Net: Name=SLEEP_MCU
+Added Pin To Net: NetName=SPI_CLK Pin=J3-4
+Added Pin To Net: NetName=SPI_CLK Pin=U5-14
+Added Net: Name=SPI_CLK
+Added Pin To Net: NetName=SPI_CS Pin=J3-8
+Added Pin To Net: NetName=SPI_CS Pin=U5-16
+Added Net: Name=SPI_CS
+Added Pin To Net: NetName=SPI_MISO Pin=J3-10
+Added Pin To Net: NetName=SPI_MISO Pin=U5-17
+Added Net: Name=SPI_MISO
+Added Pin To Net: NetName=SPI_MOSI Pin=J3-6
+Added Net: Name=SPI_MOSI
+Added Pin To Net: NetName=STALL_MCU Pin=J3-11
+Added Pin To Net: NetName=STALL_MCU Pin=R26-1
+Added Pin To Net: NetName=STALL_MCU Pin=U6-4
+Added Net: Name=STALL_MCU
+Added Member To Class: ClassName=H_Bridge Member=Component J3 IDC-12P
+Added Member To Class: ClassName=H_Bridge Member=Component XH1 XH4

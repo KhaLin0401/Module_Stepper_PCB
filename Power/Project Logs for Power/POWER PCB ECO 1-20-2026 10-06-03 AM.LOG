@@ -1,0 +1,19 @@
+Removed Member From Class: ClassName=DC_IN Member=C?
+Change Component Footprint: Designator=C2 Old Footprint=tu hoa 10mm New Footprint=CAP ALUM 10.3MM
+Change Component Footprint: Designator=C8 Old Footprint=tu hoa 10mm New Footprint=CAP ALUM 10.3MM
+Change Component Comment : Designator=C2 Old Comment=470uF New Comment=330uF
+Change Component Comment : Designator=C8 Old Comment=470uF New Comment=330uF
+Change component parameters: Designator = "C2" ("C2"); Footprint = "tu hoa 10mm"; UniqueID = "\JMDICHGK" ("\JMDICHGK")
+Change component parameters (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Electrolit"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "330uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C8" ("C8"); Footprint = "tu hoa 10mm"; UniqueID = "\TPXYVSIT" ("\TPXYVSIT")
+Change component parameters (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Electrolit"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "330uF"; VariantName = "[No Variations]"

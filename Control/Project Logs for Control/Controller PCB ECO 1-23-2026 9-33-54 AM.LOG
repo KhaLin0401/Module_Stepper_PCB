@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=IN_MCU_1 Pin=U1-20
+Removed Pin From Net: NetName=IN_MCU_2 Pin=U1-21
+Removed Pin From Net: NetName=IN_MCU_3 Pin=U1-22
+Removed Pin From Net: NetName=IN_MCU_4 Pin=U1-23
+Added Pin To Net: NetName=IN_MCU_1 Pin=U1-50
+Added Pin To Net: NetName=IN_MCU_2 Pin=U1-51
+Added Pin To Net: NetName=IN_MCU_3 Pin=U1-52
+Added Pin To Net: NetName=IN_MCU_4 Pin=U1-53

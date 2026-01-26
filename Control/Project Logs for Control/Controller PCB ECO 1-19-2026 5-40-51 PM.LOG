@@ -1,0 +1,21 @@
+Added Component: Designator=U5(SOIC127P600X175-8N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/AT24C256C-SSHL-T/Microchip/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Microchip"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AT24C256C-SSHL-T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SO-8 Microchip"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/AT24C256C-SSHL-T/Microchip/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetR59_1 Pin=U5-1
+Added Pin To Net: NetName=NetR60_1 Pin=U5-2
+Added Pin To Net: NetName=NetR61_1 Pin=U5-3
+Added Pin To Net: NetName=SDA Pin=U5-5
+Added Pin To Net: NetName=SCL Pin=U5-6
+Added Pin To Net: NetName=NetR58_1 Pin=U5-7
+Added Pin To Net: NetName=5V Pin=U5-8
+Add Net: Net with name "DGND" already exists
+Add Net: Net with name "LED1" already exists
+Add Net: Net with name "LED2" already exists
+Add Net: Net with name "LED3" already exists
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator

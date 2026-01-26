@@ -1,0 +1,29 @@
+Removed Pin From Net: NetName=5V Pin=XH1-1
+Removed Pin From Net: NetName=3V3 Pin=XH1-2
+Removed Pin From Net: NetName=DGND Pin=XH1-3
+Removed Member From Class: ClassName=H_Bridge Member=XH1
+Change Component Footprint: Designator=C1 Old Footprint=DIP-EC10X22X40 New Footprint=Cap electrolitic radial 16x31.5-7.5
+Change Component Footprint: Designator=C2 Old Footprint=DIP-EC10X22X40 New Footprint=tu hoa 10mm
+Change Component Footprint: Designator=XH1 Old Footprint=XH4/2.54mm/180 New Footprint=XH5/2.54mm/180
+Change Component Comment : Designator=C2 Old Comment=4700uF New Comment=470uF
+Change Component Comment : Designator=C1 Old Comment=4700uF New Comment=2200uF
+Change Component Comment : Designator=XH1 Old Comment=XH4 New Comment=XH5
+Change component parameters: Designator = "C2" ("C2"); Footprint = "DIP-EC10X22X40"; UniqueID = "\OEGIRWQX" ("\OEGIRWQX")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH006866"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Hóa 470uF 50V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C1" ("C1"); Footprint = "DIP-EC10X22X40"; UniqueID = "\PANYQUWO" ("\PANYQUWO")
+Change component parameters (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "Dip"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Electrolit"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "2200uF"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VIN_CLEAN Pin=XH1-1
+Added Pin To Net: NetName=5V Pin=XH1-2
+Added Pin To Net: NetName=3V3 Pin=XH1-3
+Added Pin To Net: NetName=PGND Pin=XH1-5
+Added Member To Class: ClassName=DC_IN Member=Component XH1 XH5

@@ -1,0 +1,127 @@
+Removed Member From Class: ClassName=Designator Member=C17
+Removed Member From Class: ClassName=Designator Member=C18
+Removed Member From Class: ClassName=Designator Member=C21
+Removed Member From Class: ClassName=Designator Member=C22
+Removed Member From Class: ClassName=Designator Member=C33
+Removed Member From Class: ClassName=Designator Member=C34
+Removed Member From Class: ClassName=Designator Member=C35
+Removed Member From Class: ClassName=Designator Member=C36
+Removed Member From Class: ClassName=Designator Member=C41
+Removed Member From Class: ClassName=Designator Member=C?
+Removed Member From Class: ClassName=Designator Member=D16
+Removed Member From Class: ClassName=Designator Member=D17
+Removed Member From Class: ClassName=Designator Member=D18
+Removed Member From Class: ClassName=Designator Member=D19
+Removed Member From Class: ClassName=Designator Member=D?
+Removed Member From Class: ClassName=Designator Member=F2
+Removed Member From Class: ClassName=Designator Member=F3
+Removed Member From Class: ClassName=Designator Member=IC1
+Removed Member From Class: ClassName=Designator Member=J2
+Removed Member From Class: ClassName=Designator Member=J4
+Removed Member From Class: ClassName=Designator Member=J6
+Removed Member From Class: ClassName=Designator Member=J7
+Removed Member From Class: ClassName=Designator Member=J8
+Removed Member From Class: ClassName=Designator Member=K?
+Removed Member From Class: ClassName=Designator Member=L6
+Removed Member From Class: ClassName=Designator Member=L7
+Removed Member From Class: ClassName=Designator Member=L?
+Removed Member From Class: ClassName=Designator Member=Q1
+Removed Member From Class: ClassName=Designator Member=Q2
+Removed Member From Class: ClassName=Designator Member=Q3
+Removed Member From Class: ClassName=Designator Member=Q4
+Removed Member From Class: ClassName=Designator Member=R8
+Removed Member From Class: ClassName=Designator Member=R9
+Removed Member From Class: ClassName=Designator Member=R10
+Removed Member From Class: ClassName=Designator Member=R11
+Removed Member From Class: ClassName=Designator Member=R12
+Removed Member From Class: ClassName=Designator Member=R16
+Removed Member From Class: ClassName=Designator Member=R17
+Removed Member From Class: ClassName=Designator Member=R19
+Removed Member From Class: ClassName=Designator Member=R30
+Removed Member From Class: ClassName=Designator Member=R31
+Removed Member From Class: ClassName=Designator Member=R32
+Removed Member From Class: ClassName=Designator Member=R33
+Removed Member From Class: ClassName=Designator Member=R50
+Removed Member From Class: ClassName=Designator Member=R51
+Removed Member From Class: ClassName=Designator Member=R52
+Removed Member From Class: ClassName=Designator Member=R53
+Removed Member From Class: ClassName=Designator Member=R54
+Removed Member From Class: ClassName=Designator Member=R55
+Removed Member From Class: ClassName=Designator Member=R56
+Removed Member From Class: ClassName=Designator Member=R57
+Removed Member From Class: ClassName=Designator Member=R58
+Removed Member From Class: ClassName=Designator Member=R59
+Removed Member From Class: ClassName=Designator Member=R60
+Removed Member From Class: ClassName=Designator Member=R61
+Removed Member From Class: ClassName=Designator Member=U7
+Removed Member From Class: ClassName=Designator Member=U8
+Removed Member From Class: ClassName=Designator Member=U?
+Change Component Designator: OldDesignator=C? NewDesignator=C3
+Change Component Designator: OldDesignator=C? NewDesignator=C11
+Change Component Designator: OldDesignator=C? NewDesignator=C12
+Change Component Designator: OldDesignator=D? NewDesignator=D1
+Change Component Designator: OldDesignator=D? NewDesignator=D2
+Change Component Designator: OldDesignator=J? NewDesignator=J3
+Change Component Designator: OldDesignator=K? NewDesignator=K1
+Change Component Designator: OldDesignator=K? NewDesignator=K2
+Change Component Designator: OldDesignator=L? NewDesignator=L1
+Change Component Designator: OldDesignator=L? NewDesignator=L2
+Change Component Designator: OldDesignator=R? NewDesignator=R6
+Change Component Designator: OldDesignator=R? NewDesignator=R13
+Change Component Designator: OldDesignator=R? NewDesignator=R14
+Change Component Designator: OldDesignator=R? NewDesignator=R15
+Change Component Designator: OldDesignator=R? NewDesignator=R18
+Change Component Designator: OldDesignator=U? NewDesignator=U3
+Change Component Designator: OldDesignator=U? NewDesignator=U4
+Change Component Designator: OldDesignator=XH? NewDesignator=XH2
+Added Component: Designator=U2(SOIC127P700X210-16N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/TLP281-4/Toshiba/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Toshiba Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TLP281-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOP-16 Toshiba"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TLP281-4/Toshiba/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add component: Footprint Not Found SOIC127P600X175-8N
+Added Pin To Net: NetName=DIN1 Pin=U2-1
+Added Pin To Net: NetName=PGND Pin=U2-2
+Added Pin To Net: NetName=DIN2 Pin=U2-3
+Added Pin To Net: NetName=PGND Pin=U2-4
+Added Pin To Net: NetName=DIN3 Pin=U2-5
+Added Pin To Net: NetName=PGND Pin=U2-6
+Added Pin To Net: NetName=DIN4 Pin=U2-7
+Added Pin To Net: NetName=PGND Pin=U2-8
+Added Pin To Net: NetName=DGND Pin=U2-9
+Added Pin To Net: NetName=IN_ISOLATE_4 Pin=U2-10
+Added Pin To Net: NetName=DGND Pin=U2-11
+Added Pin To Net: NetName=IN_ISOLATE_3 Pin=U2-12
+Added Pin To Net: NetName=DGND Pin=U2-13
+Added Pin To Net: NetName=IN_ISOLATE_2 Pin=U2-14
+Added Pin To Net: NetName=DGND Pin=U2-15
+Added Pin To Net: NetName=IN_ISOLATE_1 Pin=U2-16
+Add Pin To Net: Unknown Pin: Pin U9-1
+Add Pin To Net: Unknown Pin: Pin U9-2
+Add Pin To Net: Unknown Pin: Pin U9-3
+Add Pin To Net: Unknown Pin: Pin U9-5
+Add Pin To Net: Unknown Pin: Pin U9-6
+Add Pin To Net: Unknown Pin: Pin U9-7
+Add Pin To Net: Unknown Pin: Pin U9-8
+Change Net Name : Old Net Name=NetC?_2 New Net Name=NetC12_2
+Change Net Name : Old Net Name=NetL?_2 New Net Name=NetL2_2
+Change Net Name : Old Net Name=NetR?_2 New Net Name=NetR15_2
+Add Net: Net with name "DGND" already exists
+Added Pin To Net: NetName=NetC11_2 Pin=C11-2
+Added Pin To Net: NetName=NetC11_2 Pin=D1-1
+Added Pin To Net: NetName=NetC11_2 Pin=K1-3
+Added Pin To Net: NetName=NetC11_2 Pin=U3-4
+Added Net: Name=NetC11_2
+Added Pin To Net: NetName=NetL1_2 Pin=L1-2
+Added Pin To Net: NetName=NetL1_2 Pin=R13-1
+Added Net: Name=NetL1_2
+Added Pin To Net: NetName=NetR13_2 Pin=R13-2
+Added Pin To Net: NetName=NetR13_2 Pin=R14-2
+Added Pin To Net: NetName=NetR13_2 Pin=U3-1
+Added Net: Name=NetR13_2
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Add Class: Class already exists: Designator
+Added Member To Class: ClassName=Designator Member=Component C3 106

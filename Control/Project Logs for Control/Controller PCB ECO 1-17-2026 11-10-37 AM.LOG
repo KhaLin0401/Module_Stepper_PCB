@@ -1,0 +1,19 @@
+Removed Pin From Net: NetName=OSCOUT Pin=XT?-1
+Removed Pin From Net: NetName=OSCIN Pin=XT?-2
+Removed Member From Class: ClassName=Controller Member=XT?
+Add component: Footprint Not Found SOIC127P600X175-8N
+Added Component: Designator=Y?(Thach Anh 2 chan SMD5032)
+Add component (AddParameter): Name = "Value"; Value = "4Mhz"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin U9-1
+Add Pin To Net: Unknown Pin: Pin U9-2
+Add Pin To Net: Unknown Pin: Pin U9-3
+Add Pin To Net: Unknown Pin: Pin U9-4
+Add Pin To Net: Unknown Pin: Pin U9-5
+Add Pin To Net: Unknown Pin: Pin U9-6
+Add Pin To Net: Unknown Pin: Pin U9-7
+Add Pin To Net: Unknown Pin: Pin U9-8
+Added Pin To Net: NetName=OSCOUT Pin=Y?-1
+Added Pin To Net: NetName=OSCIN Pin=Y?-2
+Add Class Member: Failed to add class member : Component U9 AT24C256C-SSHL-T
+Added Member To Class: ClassName=Controller Member=Component U? STM32F103RBT6TR
+Added Member To Class: ClassName=Controller Member=Component Y? 8Mhz

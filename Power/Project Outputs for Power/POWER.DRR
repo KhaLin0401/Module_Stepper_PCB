@@ -1,0 +1,20 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: POWER.PcbDoc   1/26/2026  3:22:43 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : POWER.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.2mm (8mil)                                              Round             24        PTH        29.08mm (1.15inch)
+T2      0.3mm (12mil)                                             Round             85        PTH        745.57mm (29.35inch)
+T3      0.5mm (20mil)                                             Round             1         PTH        0.00mm (0.00inch)
+T4      0.9mm (35mil)                                             Round             12        PTH        27.94mm (1.10inch)
+T5      1mm (39mil)                                               Round             7         PTH        81.97mm (3.23inch)
+T6      1.6mm (63mil)                                             Round             9         PTH        149.77mm (5.90inch)
+T7      3mm (118mil)                                              Round             6         PTH        285.00mm (11.22inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              144
+
+Total Processing Time (hh:mm:ss) : 00:00:00

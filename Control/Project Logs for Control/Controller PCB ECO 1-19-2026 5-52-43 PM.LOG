@@ -1,0 +1,8 @@
+Added Pin To Net: NetName=LED1 Pin=J8-6
+Added Pin To Net: NetName=LED2 Pin=J8-8
+Added Pin To Net: NetName=LED3 Pin=J8-10
+Add Net: Net with name "DGND" already exists
+Change Class Name : Old Net Name=Designator New Net Name=CONTROLLER
+Added Class: Name=I2C
+Added Class: Name=INPUT
+Added Class: Name=RS485

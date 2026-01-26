@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=5V Pin=C3-2
+Removed Pin From Net: NetName=5V Pin=J3-1
+Removed Pin From Net: NetName=SCL Pin=J3-3
+Removed Pin From Net: NetName=SDA Pin=J3-4
+Removed Pin From Net: NetName=LED1 Pin=J3-6
+Removed Pin From Net: NetName=LED2 Pin=J3-8
+Removed Pin From Net: NetName=LED3 Pin=J3-10
+Removed Member From Class: ClassName=CONTROLLER Member=C3
+Removed Member From Class: ClassName=CONTROLLER Member=J3
+Add Net: Net with name "DGND" already exists
