@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=OSCOUT Pin=R48-1
+Removed Pin From Net: NetName=OSCIN Pin=R48-2
+Removed Member From Class: ClassName=CONTROLLER Member=R48
+Added Component: Designator=R20(tro smd 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH005469"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 1M"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=OSCOUT Pin=R20-1
+Added Pin To Net: NetName=OSCIN Pin=R20-2
+Added Member To Class: ClassName=CONTROLLER Member=Component R20 1M

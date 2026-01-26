@@ -1,0 +1,46 @@
+Removed Member From Class: ClassName=I2C Member=C18
+Removed Member From Class: ClassName=INPUT Member=J3
+Removed Member From Class: ClassName=CONTROLLER Member=J5
+Removed Member From Class: ClassName=RS485 Member=L3
+Removed Member From Class: ClassName=CONTROLLER Member=Q7
+Removed Member From Class: ClassName=RS485 Member=R9
+Removed Member From Class: ClassName=CONTROLLER Member=R26
+Removed Member From Class: ClassName=CONTROLLER Member=R28
+Removed Member From Class: ClassName=CONTROLLER Member=R29
+Removed Member From Class: ClassName=RS485 Member=R35
+Removed Member From Class: ClassName=RS485 Member=R37
+Removed Member From Class: ClassName=CONTROLLER Member=R38
+Removed Member From Class: ClassName=CONTROLLER Member=R39
+Removed Member From Class: ClassName=INPUT Member=U2
+Removed Member From Class: ClassName=RS485 Member=U2
+Removed Member From Class: ClassName=RS485 Member=U7
+Added Member To Class: ClassName=CONTROLLER Member=Component C1 20pF
+Added Member To Class: ClassName=CONTROLLER Member=Component C2 104
+Added Member To Class: ClassName=CONTROLLER Member=Component C6 20pF
+Added Member To Class: ClassName=CONTROLLER Member=Component C8 20pF
+Added Member To Class: ClassName=CONTROLLER Member=Component C10 20pF
+Added Member To Class: ClassName=I2C Member=Component C11 104
+Added Member To Class: ClassName=INPUT Member=Component C21 104
+Added Member To Class: ClassName=CONTROLLER Member=Component J1 IDC-12P
+Added Member To Class: ClassName=INPUT Member=Component J4 KF128-4P
+Added Member To Class: ClassName=RS485 Member=Component L1 LED 0805
+Added Member To Class: ClassName=CONTROLLER Member=Component Q1 BC817
+Added Member To Class: ClassName=INPUT Member=Component Q4 2N7002-7-F
+Added Member To Class: ClassName=CONTROLLER Member=Component R1 4.7k
+Added Member To Class: ClassName=CONTROLLER Member=Component R2 4.7k
+Added Member To Class: ClassName=CONTROLLER Member=Component R3 4.7k
+Added Member To Class: ClassName=CONTROLLER Member=Component R5 100k
+Added Member To Class: ClassName=CONTROLLER Member=Component R8 1k
+Added Member To Class: ClassName=CONTROLLER Member=Component R11 1k
+Added Member To Class: ClassName=CONTROLLER Member=Component R12 1k
+Added Member To Class: ClassName=CONTROLLER Member=Component R13 1k
+Added Member To Class: ClassName=RS485 Member=Component R18 2.2k
+Added Member To Class: ClassName=RS485 Member=Component R19 4.7k
+Added Member To Class: ClassName=RS485 Member=Component R20 4.7k
+Added Member To Class: ClassName=INPUT Member=Component R30 4.7k
+Added Member To Class: ClassName=INPUT Member=Component R31 1k
+Added Member To Class: ClassName=RS485 Member=Component U3 CD4069UBM96
+Added Member To Class: ClassName=RS485 Member=Component U4 SN74HC14N
+Added Member To Class: ClassName=RS485 Member=Component U5 ADUM1201ARZ-RL7
+Added Member To Class: ClassName=INPUT Member=Component U8 OPTO PC817 SMD
+Added Member To Class: ClassName=CONTROLLER Member=Component Y1 ABS25-32.768KHZ-T

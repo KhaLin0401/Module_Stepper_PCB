@@ -1,0 +1,8 @@
+Change Component Footprint: Designator=R21 Old Footprint=tro smd 1206 New Footprint=RES 0805 (2012X06L)
+Change component parameters: Designator = "R21" ("R21"); Footprint = "tro smd 1206"; UniqueID = "\JGIMLJSR\JUGIQZMT" ("\JGIMLJSR\JUGIQZMT")
+Change component parameters (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Rating"; Value = "0.125W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"

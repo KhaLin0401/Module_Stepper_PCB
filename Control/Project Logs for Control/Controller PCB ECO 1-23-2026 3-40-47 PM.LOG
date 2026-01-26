@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=DIR_MCU Pin=U1-55
+Removed Pin From Net: NetName=SLEEP_MCU Pin=U1-57
+Added Pin To Net: NetName=SLEEP_MCU Pin=U1-55
+Added Pin To Net: NetName=DIR_MCU Pin=U1-57

@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=NetC1_1 Pin=C1-1
+Removed Pin From Net: NetName=PGND Pin=C1-2
+Removed Pin From Net: NetName=PGND Pin=C1-2
+Removed Member From Class: ClassName=DC_IN Member=C1
+Added Component: Designator=C?(CAP_EEVFK1H102M)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/EEVFK1H102M/Panasonic/view-part/5787261/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digi-Key_Part_Number"; Value = "PCE3477CT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "EEVFK1H102M"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "RADIAL-2 Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/EEVFK1H102M/Panasonic/view-part/5787261/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC1_1 Pin=C?-1
+Added Pin To Net: NetName=PGND Pin=C?-2
+Change Net Name : Old Net Name=NetC1_1 New Net Name=NetC2_1
+Added Member To Class: ClassName=DC_IN Member=Component C? EEVFK1H102M

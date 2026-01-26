@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=RL1 Pin=L3-1
+Added Pin To Net: NetName=RL2 Pin=L4-1
+Added Pin To Net: NetName=DGND Pin=U1-12
+Change Net Name : Old Net Name=DGND New Net Name=AGND

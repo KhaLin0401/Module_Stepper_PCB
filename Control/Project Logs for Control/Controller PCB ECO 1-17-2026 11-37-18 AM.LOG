@@ -1,0 +1,37 @@
+Removed Member From Class: ClassName=Controller Member=U?
+Added Component: Designator=J?(IDC2.54-12P)
+Add component: Footprint Not Found SOIC127P600X175-8N
+Add Pin To Net: Unknown Pin: Pin U9-1
+Add Pin To Net: Unknown Pin: Pin U9-2
+Add Pin To Net: Unknown Pin: Pin U9-3
+Add Pin To Net: Unknown Pin: Pin U9-4
+Add Pin To Net: Unknown Pin: Pin U9-5
+Add Pin To Net: Unknown Pin: Pin U9-6
+Add Pin To Net: Unknown Pin: Pin U9-7
+Add Pin To Net: Unknown Pin: Pin U9-8
+Added Pin To Net: NetName=BEMF Pin=J?-4
+Added Net: Name=BEMF
+Added Pin To Net: NetName=DIR_MCU Pin=J?-7
+Added Net: Name=DIR_MCU
+Added Pin To Net: NetName=ENCODER Pin=J?-2
+Added Net: Name=ENCODER
+Added Pin To Net: NetName=FAULT_MCU Pin=J?-3
+Added Net: Name=FAULT_MCU
+Added Pin To Net: NetName=PULSE_MCU Pin=J?-5
+Added Net: Name=PULSE_MCU
+Added Pin To Net: NetName=RESET_MCU Pin=J?-9
+Added Net: Name=RESET_MCU
+Added Pin To Net: NetName=SLEEP_MCU Pin=J?-11
+Added Net: Name=SLEEP_MCU
+Added Pin To Net: NetName=SPI_CLK Pin=J?-6
+Added Net: Name=SPI_CLK
+Added Pin To Net: NetName=SPI_CS Pin=J?-10
+Added Net: Name=SPI_CS
+Added Pin To Net: NetName=SPI_MISO Pin=J?-12
+Added Net: Name=SPI_MISO
+Added Pin To Net: NetName=SPI_MOSI Pin=J?-8
+Added Net: Name=SPI_MOSI
+Added Pin To Net: NetName=STALL_MCU Pin=J?-1
+Added Net: Name=STALL_MCU
+Added Member To Class: ClassName=Controller Member=Component J? IDC-12P
+Add Class Member: Failed to add class member : Component U9 AT24C256C-SSHL-T
