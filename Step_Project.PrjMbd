@@ -103,6 +103,8 @@ VaultGUID=
 ManagedProjectGUID=
 RevisionGUID=
 ProjectName=Control.PrjPcb
+VaultURL=
+VaultName=
 
 [Document4]
 DocumentPath=Power\Power.PrjPcb
@@ -124,6 +126,8 @@ VaultGUID=
 ManagedProjectGUID=
 RevisionGUID=
 ProjectName=Power.PrjPcb
+VaultURL=
+VaultName=
 
 [OutputGroup1]
 Name=Netlist Outputs
